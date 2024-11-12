@@ -22,9 +22,9 @@
 | RLS Tables                            | §         |
 | Direct Query Tables                   |           | (DQ)
 
-**For planning semantic models:**
-| Item                  | Prefix    | Postfix
-| -                     | -         | -
-| Fact Tables           | €         |
-| Dimension Tables      | *         |
-| Writeback tables      | !         |
+**Composite semantic models:**
+| Item                                  | Prefix    | Postfix
+| -                                     | -         | -
+| Fact Tables                           | €         |
+| Dimension Tables                      | *         |
+| Writeback tables (e.g. for planning)  | !         |
