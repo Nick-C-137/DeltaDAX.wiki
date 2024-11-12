@@ -13,8 +13,8 @@
 | Business Key Columns in Facts                                             | _BK - *DimensionTableName*                        |
 | Business Key Columns in Facts (multiple w. use relationship calc group)   | _BK - *DimensionTableName* \| *RelationName*      | Postfix with a space and a "\*" to set the default active relationship.
 | Business Key Columns in Facts (multiple w. role playing relations)        | _BK - *DimensionTableName* / *RelationName*       |
-| Date Key Columns (multiple w. use relationship calc group)                | _DK - *CalendarTableName* \| *RelationName*       | Postfix with a space and a "\*" to set the default active relationship.
-| Date Key Columns in Facts (multiple w. role playing relations)            | _DK - *CalendarTableName* / *RelationName*        | 
+| Date Key Columns (w. use relationship calc group)                         | _DK - *CalendarTableName* \| *RelationName*       | Postfix with a space and a "\*" to set the default active relationship.
+| Date Key Columns in Facts (w. role playing relations)                     | _DK - *CalendarTableName* / *RelationName*        | 
 | Many-to-many relationship columns                                         | _MM - *ColumnName*                                |
 | Measure Columns in Fact Tables                                            | _MS - *ColumnName*                                |
 | Calculation Groups                                                        | # *TableName*                                     | A calc group for use relationships is auto generated w. prefix.
