@@ -4,11 +4,9 @@ This wiki is your comprehensive guide to our open-source repository, offering de
 
 Explore the sections to find:
 
-**Getting Started:** Step-by-step instructions to set up and run the project.
+**Getting Started:** Step-by-step instructions to set up and run DeltaT.
 
-**Documentation:** In-depth explanations of the project's structure and components.
-
-**Naming Conventions:** A quick overview of the DeltaT naming conventions, and the ones we recommend. 
+**Documentation:** In-depth explanations of DeltaT's usage, structure and components.
 
 **Contribution Guidelines:** Learn how to contribute code, report issues, and suggest features.
 
